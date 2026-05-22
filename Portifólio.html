@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniel Maciel | Portfólio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+.hero{
+    max-width:800px;
+}
+
+.hero img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #38bdf8;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:3rem;
+    color:#38bdf8;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:1.1rem;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+section{
+    padding:80px 10%;
+}
+
+h2{
+    text-align:center;
+    color:#38bdf8;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.contato{
+    text-align:center;
+}
+
+.contato a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#020617;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="hero">
+
+        <!-- TROQUE PELA SUA FOTO -->
+        <img src="sua-foto.jpg" alt="Daniel Maciel">
+
+        <h1>Daniel Maciel</h1>
+
+        <p>
+            Estudante de Jogos Digitais no IFRJ,
+            apaixonado por desenvolvimento de jogos,
+            game design e level design.
+        </p>
+
+        <a href="#contato" class="btn">Entrar em Contato</a>
+
+    </div>
+</header>
+
+<section>
+    <h2>Sobre Mim</h2>
+
+    <div class="card">
+        <p>
+            Sou aluno de Jogos Digitais no IFRJ e estou iniciando
+            minha carreira na indústria de games. Tenho interesse em
+            Game Design, especialmente na criação de fases e
+            experiências para jogadores. Busco oportunidades para
+            aprender, colaborar em projetos e desenvolver minhas
+            habilidades profissionais.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Formação</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>IFRJ</h3>
+            <p>Curso Superior em Jogos Digitais</p>
+            <p>1º Período</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Habilidades</h2>
+
+    <div class="cards">
+        <div class="card">Game Design</div>
+        <div class="card">Level Design</div>
+        <div class="card">Documentação de Jogos</div>
+        <div class="card">Prototipagem</div>
+        <div class="card">Trabalho em Equipe</div>
+        <div class="card">Criatividade</div>
+    </div>
+</section>
+
+<section>
+    <h2>Projetos</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Slime Tower</h3>
+            <p>
+                Projeto de jogo Runner no qual participo
+                como Game Designer com foco em Level Design,
+                ajudando na criação das fases e na experiência
+                do jogador.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Projetos Acadêmicos</h3>
+            <p>
+                Desenvolvimento de protótipos e estudos
+                relacionados à criação de jogos digitais
+                durante a formação no IFRJ.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contato">
+    <h2>Contato</h2>
+
+    <div class="contato">
+
+        <p>
+            📧 Email:
+            <a href="mailto:danielrj.maciel@gmail.com">
+                danielrj.maciel@gmail.com
+            </a>
+        </p>
+
+        <br>
+
+        <p>
+            📱 WhatsApp:
+            <a href="https://wa.me/5521981268500">
+                +55 (21) 98126-8500
+            </a>
+        </p>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Daniel Maciel - Portfólio
+</footer>
+
+</body>
+</html>
